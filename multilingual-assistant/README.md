@@ -7,10 +7,14 @@ data/raw/manuals/ : https://cache.industry.siemens.com/dl/files/547/109748547/at
 data/raw/troubleshoot/ : https://cache.industry.siemens.com/dl/files/569/109748569/att_923584/v1/808D_808D_ADV_service_man_0617_en-US.pdf
 
 run 
+
 > python pipelines/extract_codes.py
+
 or
+
 Use LLM to extract codes from troubleshoot file in JSON-format, example given under.
 Example:
+
 {
     "id": "",
     "section": "",
