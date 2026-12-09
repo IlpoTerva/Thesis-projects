@@ -1,0 +1,4 @@
+results/
+data/raw/manuals/*.pdf
+data/raw/troubleshoot/*.pdf
+data/cases.json
