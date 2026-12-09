@@ -4,6 +4,7 @@
 
 Download i.e. Siemens data:
 data/raw/manuals/ : https://cache.industry.siemens.com/dl/files/547/109748547/att_923550/v1/808D_808D_ADV_turning_op_man_0617_en-US.pdf
+
 data/raw/troubleshoot/ : https://cache.industry.siemens.com/dl/files/569/109748569/att_923584/v1/808D_808D_ADV_service_man_0617_en-US.pdf
 
 run 
