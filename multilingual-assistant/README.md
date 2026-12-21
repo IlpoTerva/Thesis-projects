@@ -37,11 +37,11 @@ Copy `.env.example` to `.env` and edit as needed:
 create data folders
 `mkdir data/raw/manuals data/raw/troubleshoot`
 
-Download data for manuals and/or troubleshoot guides, e.g. Siemens data:
+Save data:
 
-data/raw/manuals/ : https://cache.industry.siemens.com/dl/files/547/109748547/att_923550/v1/808D_808D_ADV_turning_op_man_0617_en-US.pdf
+manuals to `data/raw/manuals`
 
-data/raw/troubleshoot/ : https://cache.industry.siemens.com/dl/files/569/109748569/att_923584/v1/808D_808D_ADV_service_man_0617_en-US.pdf
+troubleshoot to `data/raw/troubleshoot`
 
 #### Extracting cases from troubleshoot manual:
 
