@@ -36,7 +36,7 @@ All numerical analysis is done by deterministic Python functions exposed to the 
 | Tool | What it does | Parameters |
 | -------- | ------- | ------- |
 | routings | how products have been routed historically base on product family | product family |
-| most_common | what has caused the most downtime, what faults occur the most | time range,  |
+| most_common | what has caused the most downtime, what faults occur the most | time range,  work center, fault code |
 | search_documents | Retrieves relevant chunks from fault logs | query |
 
 ### Installation
