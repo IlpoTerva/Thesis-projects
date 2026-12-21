@@ -23,14 +23,14 @@ Copy `.env.example` to `.env` and edit as needed:
 
 | Variable | Default | Description |
 | ------ | ------- | ------ |
-| OLLAMA_BASE_URL | http://localhost:11343/v1 | Ollama server |
+| OLLAMA_BASE_URL | localhost:11343/v1 | Ollama server |
 | OLLAMA_MODEL | qwen2.5:14b-instruct | Model used to generate answer |
 | TRANSLATE_MODEL | translategemma:4b | Model used to translate queries and answers |
 | EMBEDDING_MODEL | multilingual-e5-large | Model used for document embeddings |
 | VECTOR_STORE_DIR | data/chroma_store | Location of document index |
 | MANUALS_COLLECTION | manuals | Chroma collection |
 | TROUBLESHOOT_COLLECTION | troubleshoot | Chroma collection |
-| FRONTEND_ORIGIN | http://localhost:5173 | Web GUI origin |
+| FRONTEND_ORIGIN | localhost:5173 | Web GUI origin |
 
 ### Before usage add data
 
