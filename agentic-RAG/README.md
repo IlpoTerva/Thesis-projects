@@ -9,7 +9,7 @@ and it finds supporting information such as fault logs in unstructured documents
 
 #### MES data (synthetic)
 
-The production data is **bold synthetic** and it was generated to look like a typical high-mix low-volume job shop. About 4000 rows covering
+The production data (found in data/mes) is **bold synthetic** and it was generated to look like a typical high-mix low-volume job shop. About 4000 rows covering
 
 * jobs and operations
 * setup, run and downtime
@@ -18,12 +18,6 @@ The production data is **bold synthetic** and it was generated to look like a ty
 
 The data s served from a mock MES API (data/data_api.py) rather than read directly from a file, to mimic how the assistant
 would connect to a real MES
-
-Schema (main fields)
-
-| Field | type | description |
-| ----- | ----- | ----- |
-|
 
 #### Documents
 
@@ -48,15 +42,14 @@ All numerical analysis is done by deterministic Python functions exposed to the 
 ### Installation
 
 **bold Requirements:** Python 3.11+, ollama 0.34+
-'''bash
 
-'cd agentic-RAG'
-'python -m venv .venv'
-'source .venv/bin/activate'
-'pip install requirements.txt'
+`cd agentic-RAG`
+`python -m venv .venv`
+`source .venv/bin/activate`
+`pip install requirements.txt`
 
-'# pull model from ollama'
-'ollama pull [model]'
+`# pull model from ollama`
+`ollama pull [model]`
 
 
 ### Configureation
@@ -73,12 +66,12 @@ Copy .env.examoke to .env and edit as needed:
 
 ### Usage
 
-'# 1. MES API'
-'cd data'
-'uvicorn data_api.app'
+`# 1. MES API`
+`cd data`
+`uvicorn data_api.app`
 
-'# 2. run agent'
-'python main.py'
+`# 2. run agent`
+`python main.py`
 
 ### Example questions
 
