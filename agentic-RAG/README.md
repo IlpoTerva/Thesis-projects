@@ -9,7 +9,7 @@ and it finds supporting information such as fault logs in unstructured documents
 
 #### MES data (synthetic)
 
-The production data (found in data/mes) is **bold synthetic** and it was generated to look like a typical high-mix low-volume job shop. About 4000 rows covering
+The production data (found in data/mes) is **synthetic** and it was generated to look like a typical high-mix low-volume job shop. About 4000 rows covering
 
 * jobs and operations
 * setup, run and downtime
