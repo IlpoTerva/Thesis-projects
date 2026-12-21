@@ -43,23 +43,20 @@ All numerical analysis is done by deterministic Python functions exposed to the 
 
 **bold Requirements:** Python 3.11+, ollama 0.34+
 
-`cd agentic-RAG`
-
-`python -m venv .venv`
-
-`source .venv/bin/activate`
-
-`pip install requirements.txt`
-
 ```
+cd agentic-RAG
+python -m venv .venv
+source .venv/bin/activate
+pip install requirements.txt
+
 # pull model from ollama
 ollama pull [model]
 ```
 
 
-### Configureation
+### Configuration
 
-Copy .env.examoke to .env and edit as needed:
+Copy .env.example to .env and edit as needed:
 
 | Variable | Default | Description |
 | ------- | ------- | ------- |
@@ -71,12 +68,14 @@ Copy .env.examoke to .env and edit as needed:
 
 ### Usage
 
-`# 1. MES API`
-`cd data`
-`uvicorn data_api.app`
+```
+# 1. MES API
+cd data
+uvicorn data_api.app
 
-`# 2. run agent`
-`python main.py`
+# 2. run agent
+python main.py
+```
 
 ### Example questions
 
