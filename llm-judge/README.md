@@ -18,7 +18,7 @@ Copy `.env.example` to `.env` and edit as needed:
 
 | Variable | Default | Description |
 | ---- | ----- | ------ |
-| JUDGE_BASE_URL | http://localhost:11434 | Ollama server |
+| JUDGE_BASE_URL | localhost:11434 | Ollama server |
 | JUDGE_API_KEY | None | API-key |
 | JUDGE_MODEL | None | Model to use as the judge |
 | TRANSLATE_IN | None | path to translation files (FI-EN) |
