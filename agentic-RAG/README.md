@@ -88,6 +88,6 @@ python main.py
 ### Adding a new tool
 
 1. Write a detereministic function in analytics/mes_analytics.py that takes explicit parameters and returns structured output
-2. Wrap the new tool to @tool decorator in app/tools.py by giving it a clear docstring. The agent uses it to decide when to call the tool (check the other tools for reference)
+2. Wrap the new tool to `@tool` decorator in app/tools.py by giving it a clear docstring. The agent uses it to decide when to call the tool (check the other tools for reference)
 
 
