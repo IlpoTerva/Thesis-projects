@@ -4,6 +4,14 @@ LLM-judge pipeline for finnish <-> english translation quality evaluation with M
 
 ### Installation
 
+```
+cd llm-judge
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+```
+
 ### Configuration
 
 Copy `.env.example` to `.env` and edit as needed:
@@ -20,4 +28,7 @@ Copy `.env.example` to `.env` and edit as needed:
 
 ### Usage
 
-`python cli.py`
+for args check `cli.py` 
+
+Simple run: `python cli.py`
+
