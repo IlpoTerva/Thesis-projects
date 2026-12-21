@@ -61,7 +61,7 @@ Copy .env.example to .env and edit as needed:
 | Variable | Default | Description |
 | ------- | ------- | ------- |
 | OLLAMA_BASE_URL | http://localhost:11434 | Ollama server |
-| LLM_MODEL | Qwen2.5:14b-instruct | Model used by the agent |
+| MODEL | Qwen2.5:14b-instruct | Model used by the agent |
 | EMBEDDING_MODEL | multilingual-e5-large | Model used for document embeddings |
 | DATA_ENPOINT | http://localhost:5173 | Mock MES API endpoint |
 | VECTOR_STORE_DIR | data/chroma_store | Location of the document index |
