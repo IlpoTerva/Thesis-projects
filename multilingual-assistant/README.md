@@ -1,8 +1,25 @@
-## Before using add data
+## Multilingual assistant for searching machine manuals and troubleshoot issues
 
-> mkdir data/raw/manuals data/raw/troubleshoot
+### Installation
 
-Download i.e. Siemens data:
+```
+cd multilingual-assistant
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.py
+
+#pull models through ollama
+ollama pull [model]
+
+cd ui
+npm install
+```
+
+### Before usage add data
+
+`mkdir data/raw/manuals data/raw/troubleshoot`
+
+Download e.g. Siemens data:
 
 data/raw/manuals/ : https://cache.industry.siemens.com/dl/files/547/109748547/att_923550/v1/808D_808D_ADV_turning_op_man_0617_en-US.pdf
 
@@ -17,7 +34,7 @@ or
 Use LLM to extract codes from troubleshoot file in JSON-format, example given under.
 Example:
 
-{
+    {
     "id": "",
     "section": "",
     "page": ,
@@ -26,19 +43,27 @@ Example:
     "alarm_codes": [],
     "alarm_text": "",
     "steps": [
-      "Steps to fix the issue"
+      "Steps to fix the issue": [],
     ]
-  },
+      },
 
 
-## run
+### Usage
 
-CLI
-> python main.py
+#### First run build vector index
 
-UI:
-> npm install
-> npm run dev
+`python pipelines/build_vector_index.py`
 
-Another terminal
-> uvicorn app.main:app
+#### CLI
+
+`python main.py`
+
+#### GUI
+
+```
+npm run dev
+
+# Another terminal
+uvicorn app.main:app
+```
+
