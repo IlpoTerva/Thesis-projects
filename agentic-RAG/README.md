@@ -44,12 +44,17 @@ All numerical analysis is done by deterministic Python functions exposed to the 
 **bold Requirements:** Python 3.11+, ollama 0.34+
 
 `cd agentic-RAG`
+
 `python -m venv .venv`
+
 `source .venv/bin/activate`
+
 `pip install requirements.txt`
 
-`# pull model from ollama`
-`ollama pull [model]`
+```
+# pull model from ollama
+ollama pull [model]
+```
 
 
 ### Configureation
