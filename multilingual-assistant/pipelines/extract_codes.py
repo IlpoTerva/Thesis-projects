@@ -6,7 +6,7 @@ from app.config import settings
 from pipelines.build_vector_index import _parse_pdf, RAW_DIR_CASES
 from app.chat_lang import LLM_PLAIN
 """
-Extracting cases from the troubleshoot file. (Specified for Siemens data)
+Extracting cases from the troubleshoot file
 """
 
 
