@@ -43,7 +43,7 @@ project's config (see its README). The results in the thesis were produced with:
 - Translation (compared in llm-judge): `Llama3.2 3B`, `Qwen2.5 7B`, `Qwen2.5 14B`, `TranslateGemma 4B`
 - Judge: Claude Sonnet 5.5 (via API)
 
-Pull the default models before the first run e.g. 'ollama pull qwen2.5:14b-instruct'.
+Pull the default models before the first run e.g. `ollama pull qwen2.5:14b-instruct`.
 
 Each project has its own `requirements.txt` and setup guide. See its README.
 
